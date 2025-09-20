@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Video Meeting</title>
+  <style>
+    .grid { display: flex; flex-wrap: wrap; gap: 10px; }
+    video { width: 200px; height: 150px; background: black; }
+  </style>
+</head>
+<body>
+  <h1>Video Meeting</h1>
+  <button onclick="joinMeeting()">Join Meeting</button>
+  <button onclick="leaveMeeting()">Leave Meeting</button>
+  <div class="grid">
+    <video id="local-video" autoplay muted playsinline></video>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
